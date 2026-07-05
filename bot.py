@@ -24,6 +24,6 @@ async def generate_links(update: Update, context: ContextTypes.DEFAULT_TYPE):
     else:
         await update.message.reply_text("Format: username/password")
 
-app = ApplicationBuilder().token("TON_TOKEN_ICI").build()
+app = ApplicationBuilder().token("8422340474:AAGDgyJodTyKEi4AnV8_Q8_qli4ungsICuE").build()
 app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, generate_links))
 app.run_polling()
